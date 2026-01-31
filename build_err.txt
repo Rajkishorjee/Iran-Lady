@@ -1,0 +1,147 @@
+﻿.\gradlew.bat : 
+WARNING: A 
+restricted method in 
+java.lang.System has 
+been called
+At line:1 char:62
++ ... 
+iles\Java\jdk-24'; 
+.\gradlew.bat :app:co
+mpileDebugKotlin 
+2>&1 | Out-F ...
++                    
+    ~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (WARNING   
+ : A rest...has b    
+een called:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+WARNING: java.lang.Sy
+stem::load has been 
+called by net.rubygra
+pefruit.platform.inte
+rnal.NativeLibraryLoa
+der in an unnamed 
+module (file:/C:/User
+s/pande/.gradle/wrapp
+er/dists/gradle-9.1.0
+-bin/9agqghryom9wkf8r
+80qlhnts3/gradle-9.1.
+0/lib/native-platform
+-0.22-milestone-28.ja
+r)
+WARNING: Use --enable
+-native-access=ALL-UN
+NAMED to avoid a 
+warning for callers 
+in this module
+WARNING: Restricted 
+methods will be 
+blocked in a future 
+release unless 
+native access is 
+enabled
+
+
+> Configure project :app
+WARNING: The option setting 'android.enableJetifier=true' is deprecated.
+The current default is 'false'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:generateDebugRFile UP-TO-DATE
+
+> Task :app:compileDebugKotlin FAILED
+e: file:///C:/Users/p
+ande/OneDrive/Desktop
+/Iron%20Lady/app/src/
+main/java/com/example
+/antigravity/ui/scree
+ns/SettingsScreen.kt:
+54:17 Unresolved 
+reference 
+'IconButton'.
+e: file:///C:/Users/p
+ande/OneDrive/Desktop
+/Iron%20Lady/app/src/
+main/java/com/example
+/antigravity/ui/scree
+ns/SettingsScreen.kt:
+55:21 Unresolved 
+reference 'Icon'.
+e: file:///C:/Users/p
+ande/OneDrive/Desktop
+/Iron%20Lady/app/src/
+main/java/com/example
+/antigravity/ui/scree
+ns/SettingsScreen.kt:
+61:44 Unresolved 
+reference 'width'.
+e: file:///C:/Users/p
+ande/OneDrive/Desktop
+/Iron%20Lady/app/src/
+main/java/com/example
+/antigravity/ui/scree
+ns/SimulationScreen.k
+t:166:13 Unresolved 
+reference 
+'IconButton'.
+e: file:///C:/Users/p
+ande/OneDrive/Desktop
+/Iron%20Lady/app/src/
+main/java/com/example
+/antigravity/ui/scree
+ns/SimulationScreen.k
+t:170:17 Unresolved 
+reference 'Icon'.
+
+FAILURE: Build 
+failed with an 
+exception.
+
+* What went wrong:
+Execution failed for 
+task ':app:compileDeb
+ugKotlin'.
+> A failure occurred 
+while executing org.j
+etbrains.kotlin.compi
+lerRunner.GradleCompi
+lerRunnerWithWorkers$
+GradleKotlinCompilerW
+orkAction
+   > Compilation 
+error. See log for 
+more details
+
+* Try:
+> Run with 
+--stacktrace option 
+to get the stack 
+trace.
+> Run with --info or 
+--debug option to 
+get more log output.
+> Run with --scan to 
+generate a Build 
+Scan (Powered by 
+Develocity).
+> Get more help at ht
+tps://help.gradle.org
+.
+
+BUILD FAILED in 20s
+6 actionable tasks: 1 executed, 5 up-to-date
